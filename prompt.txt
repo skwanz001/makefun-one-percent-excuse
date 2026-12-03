@@ -1,0 +1,4 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: The One Percent Excuse (u-pad1221-the-one-percent-excuse-81abf91a) — https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a
+Entry: exactly one line, the excuse a laptop gives as it dies at one percent battery. Built with the brainstorming skill (angles first, pick the single strongest line), stdlib-only Python 3.13 entrypoint, verified against the kit gate (1-200 chars, one line).
